@@ -1,0 +1,6 @@
+{
+  "name": "Snowball Game",
+  "description": "Playable Snowball Game floating just above the Dock inside an interactive MacBook desktop screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
